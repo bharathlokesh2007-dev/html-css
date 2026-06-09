@@ -1,0 +1,12 @@
+body {
+    background-color: green;
+}
+img
+{
+    transition: transform 10s  2s;
+}
+img:hover
+{
+    background-color: red;
+    transform:translate(10cm,0cm);
+}
